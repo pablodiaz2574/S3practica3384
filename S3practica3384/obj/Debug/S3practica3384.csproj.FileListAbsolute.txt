@@ -1,0 +1,8 @@
+C:\Users\UCLAB508\source\repos\S3practica3384\S3practica3384\bin\Debug\S3practica3384.exe.config
+C:\Users\UCLAB508\source\repos\S3practica3384\S3practica3384\bin\Debug\S3practica3384.exe
+C:\Users\UCLAB508\source\repos\S3practica3384\S3practica3384\bin\Debug\S3practica3384.pdb
+C:\Users\UCLAB508\source\repos\S3practica3384\S3practica3384\obj\Debug\S3practica3384.csproj.AssemblyReference.cache
+C:\Users\UCLAB508\source\repos\S3practica3384\S3practica3384\obj\Debug\S3practica3384.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB508\source\repos\S3practica3384\S3practica3384\obj\Debug\S3practica3384.exe
+C:\Users\UCLAB508\source\repos\S3practica3384\S3practica3384\obj\Debug\S3practica3384.pdb
+C:\Users\UCLAB508\source\repos\S3practica3384\S3practica3384\obj\Debug\S3practica3384.exe.config
